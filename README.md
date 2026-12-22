@@ -49,3 +49,4 @@ In timing diagram Q0 is changing as soon as the negative edge of clock pulse is 
 <img width="1887" height="204" alt="image" src="https://github.com/user-attachments/assets/5340fb6a-0761-4d11-986c-314f3119353c" />
 
 **RESULTS**
+The 4-bit Ripple Counter was successfully designed and its counting operation was verified.
